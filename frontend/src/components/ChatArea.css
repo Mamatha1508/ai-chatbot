@@ -1,0 +1,11 @@
+.chat-header
+{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid #a79898;
+}
+.welcomescreen
+{
+    display: flex;
+    flex-direction: column;
+}

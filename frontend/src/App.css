@@ -1,0 +1,53 @@
+
+#root
+{
+  height: 100%;
+  color: white;
+}
+
+.app-layout
+{
+  width: 100%;
+  display: flex;
+}
+.side-bar
+{
+  width: 230px ;
+  display: flex;
+  flex-direction: column;
+  padding : 0px 0px 0px 30px;
+  background: rgb(13,13,13);
+  border-right: 2px solid #524c4c;
+}
+.side-bar button
+{
+  width: calc(100%-5px);
+  border-radius: 5px;
+  padding: 10px;
+  margin-right:5px ;
+}
+
+.sidebar-icons
+{
+  display: flex;
+  flex-direction: column;
+  width: 30px;
+}
+.sidebar-chats
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.chat-area
+{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: rgb(13 12 10 / 93%);
+  flex: 1;
+}
+.chat-area div
+{
+  display: flex;
+}
