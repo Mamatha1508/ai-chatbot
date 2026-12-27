@@ -3,7 +3,7 @@ import { FaPlus } from "react-icons/fa";
 import { LuPaperclip, LuArrowUp } from "react-icons/lu";
 
 
-const MessageInput=({inputMessage,setInputMessage,sendMessageHandler,send,setSend,sendButtonHandler})=>{
+const MessageInput=({messageHistory, inputMessage,setInputMessage,sendMessageHandler,send,setSend,sendButtonHandler})=>{
    
     const handleChange=(e)=>
     {
@@ -11,7 +11,7 @@ const MessageInput=({inputMessage,setInputMessage,sendMessageHandler,send,setSen
     }
    
     return (
-        <div className="message-input">
+       <div className="message-input">
             <textarea placeholder="Message AI Chatbot..."  value={inputMessage} onChange={(e)=>handleChange(e)}>
             </textarea>
             <div className="message-actions">

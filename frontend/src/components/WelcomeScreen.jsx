@@ -1,10 +1,10 @@
 import React from "react";
 import { LuBot } from "react-icons/lu";
 
-const WelcomeScreen=()=>{
+const WelcomeScreen=({messageHistory})=>{
     
     return (
-        <div className="welcomescreen">
+       messageHistory.length==0 && <div className="welcomescreen">
              <LuBot size={30}  style={{ 
                 padding: '18px 18px 0px 0px', 
                 boxSizing: 'content-box' 
